@@ -1,0 +1,122 @@
+body {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    font-family: 'Overpass', sans-serif;
+    align-items: center;
+    justify-content: center;
+    background-color: #151518;
+    min-height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    background: radial-gradient(at top center,#222D35,#161E29);
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.container2 {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(at top center,#222D35,#161E29);
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+#elements{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+#submit {
+    background-color: hsl(25, 97%, 53%);
+    color: rgb(41, 40, 40);
+    border: none;
+    padding: 20px 25px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+h1{
+    color: white;
+}
+p{
+    color: hsl(216, 12%, 54%);
+    margin-top: 0px;
+}
+button.rating {
+    background-color: #262E39;
+    color: #88919A;
+    border: none;
+    padding: 20px 25px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+}
+.ratings {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    justify-content: space-around;
+}
+button.rating:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: rgb(41, 40, 40);
+}
+button.rating:active {
+    background-color: hsl(0, 0%, 97%);
+    color: rgb(41, 40, 40);
+    transform: scale(0.95);
+}
+button.rating.selected {
+    background-color: hsl(0, 0%, 100%);
+    color: rgb(41, 40, 40);
+}
+#submit:hover {
+    background-color: hsl(20, 100%, 99%);
+    color: rgb(41, 40, 40);
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #262E39;
+    border-radius: 50%;
+}
+.result{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #262E39;
+    border-radius: 20px;
+    padding: 5px 20px;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+.container2 img{
+    width: 150px;
+}
+#thanks{
+    text-align: center;
+    width: 90%;
+}
+.result p{
+    margin: 0;
+    color: hsl(25, 97%, 53%);
+}
